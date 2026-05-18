@@ -1,0 +1,10 @@
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="16dp" android:gravity="center_horizontal">
+    <ImageView android:layout_width="100dp" android:layout_height="100dp" android:src="@android:drawable/ic_menu_info_details"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Gaborone Student Accom" android:textAppearance="?attr/textAppearanceHeadlineMedium" android:layout_marginTop="16dp"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Version 1.0.0" android:textAppearance="?attr/textAppearanceBodyMedium"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Developed for CSE201" android:layout_marginTop="24dp"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BAC - Year 2"/>
+</LinearLayout>

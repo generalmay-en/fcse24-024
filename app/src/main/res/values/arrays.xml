@@ -1,0 +1,6 @@
+<resources>
+    <array name="initial_price_values">
+        <item>1000</item>
+        <item>5000</item>
+    </array>
+</resources>
