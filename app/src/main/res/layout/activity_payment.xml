@@ -1,0 +1,19 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="16dp">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Payment" android:textAppearance="?attr/textAppearanceHeadlineMedium"/>
+    <!-- Step 1: Personal Details -->
+    <LinearLayout android:id="@+id/step1" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="16dp">
+        <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Full Name">
+            <com.google.android.material.textfield.TextInputEditText android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        </com.google.android.material.textfield.TextInputLayout>
+        <Button android:id="@+id/btnNext1" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Next" android:layout_marginTop="16dp"/>
+    </LinearLayout>
+    <!-- Step 2: Dummy Card Input (hidden by default in logic) -->
+    <LinearLayout android:id="@+id/step2" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone" android:layout_marginTop="16dp">
+        <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Card Number">
+            <com.google.android.material.textfield.TextInputEditText android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="number"/>
+        </com.google.android.material.textfield.TextInputLayout>
+        <Button android:id="@+id/btnConfirmPayment" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Confirm Payment" android:layout_marginTop="16dp"/>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,9 @@
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph" app:startDestination="@id/homeFragment">
+    <fragment android:id="@+id/homeFragment" android:name="com.example.studentaccommodation.presentation.home.HomeFragment" />
+    <fragment android:id="@+id/filterFragment" android:name="com.example.studentaccommodation.presentation.filter.FilterFragment" />
+    <fragment android:id="@+id/settingsFragment" android:name="com.example.studentaccommodation.presentation.settings.SettingsFragment" />
+    <fragment android:id="@+id/aboutFragment" android:name="com.example.studentaccommodation.presentation.about.AboutFragment" />
+    <activity android:id="@+id/detailActivity" android:name="com.example.studentaccommodation.presentation.detail.DetailActivity" />
+    <activity android:id="@+id/paymentActivity" android:name="com.example.studentaccommodation.presentation.payment.PaymentActivity" />
+</navigation>
